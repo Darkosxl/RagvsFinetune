@@ -1,1 +1,3 @@
 eval/data_clean
+venv
+.env
